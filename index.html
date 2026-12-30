@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prediction Whist privacy policy</title>
+<style>
+:root{color-scheme:light dark;--ink:#1c1c1e;--soft:#5b5b61;--page:#fffdf6;--link:#0b6b48}
+@media (prefers-color-scheme:dark){:root{--ink:#f2f2ef;--soft:#b4b4b0;--page:#0d1f18;--link:#6fd3a8}}
+body{margin:0;background:var(--page);color:var(--ink);font:1.0625rem/1.6 system-ui,-apple-system,sans-serif}
+main{max-width:40rem;margin:0 auto;padding:3rem 1.25rem 4rem}
+h1{font-size:1.9rem;line-height:1.2;margin:0 0 .25rem}
+h2{font-size:1.125rem;margin:1.75rem 0 .25rem}
+p{margin:0 0 .75rem}
+.date{color:var(--soft);margin-bottom:1.75rem}
+a{color:var(--link)}
+.x{display:none}
+</style>
+</head>
+<body>
+<main>
+<h1>Prediction Whist privacy policy</h1>
+<p class="date">Last updated: 30 December 2026.</p>
+<p>Prediction Whist is made by Roy Goode. I do not collect any personal data through the app. It has no accounts, advertising or analytics of mine.</p>
+<h2>What stays on your device</h2>
+<p>The app saves player names, scores, game history and settings on your device so that it can show them to you. I cannot see them. If you back up your device, Apple may include them in that backup.</p>
+<h2>Wi-Fi Play</h2>
+<p>Devices playing together connect directly over the local network and do not need the internet. They share what the game needs, such as player names and chips, the table’s name, cards, predictions and scores. Everyone at the table can see the names and scores. People on the same network can see the table’s name, the number of players and the current round before they join. None of it is sent to me. Each player’s device keeps the result in its own game history.</p>
+<h2>Microphone</h2>
+<p>The app uses the microphone only for hands-free play and Listen mode, which hears the numbers and questions you say, and only if you allow it. It does not keep recordings, and none are sent to me.</p>
+<p>Your speech is turned into text on your device.</p>
+<h2>Questions</h2>
+<p>Questions you ask in the app are answered on your device. If you ask through Siri, Apple handles your request under <a href="https://www.apple.com/legal/privacy/">its own privacy policy</a>.</p>
+<h2>Camera</h2>
+<p>The app uses the camera only to scan the banker’s code, and only if you allow it. It does not keep any pictures.</p>
+<h2>Sharing</h2>
+<p>If you share a result, its scores leave the app and go wherever you choose to send them.</p>
+<h2>Apple</h2>
+<p>Apple runs the App Store and TestFlight, and may collect information such as downloads and crash reports under <a href="https://www.apple.com/legal/privacy/">its own privacy policy</a>. Apple may share some of this with me, such as crash reports, depending on your device settings. I use it only to fix and improve the app.</p>
+<h2>Your choices</h2>
+<p>You can turn off microphone, camera and local network access at any time in the Settings app. You can delete saved games in the app, or delete the app to remove your games, names and settings from that device. Deleting a game does not remove its players’ names; you can forget the names shown in Recent separately. Names and scores already shared in Wi-Fi Play may remain on the other players’ devices.</p>
+<h2>If you email me</h2>
+<p>I will see your address and message. I use them only to reply, and will delete them if you ask.</p>
+<h2>Changes</h2>
+<p>If this policy changes, the new version will appear on this page with a new date.</p>
+<h2>Contact</h2>
+<p>Roy Goode, <span id="contact" data-c="121 118 128 110 118 118 107 108 71 110 116 104 112 115 53 106 118 116">&#114;&#111;&#121;&#103;&#111;&#111;&#100;&#101;<span class="x">.</span>&#64;<span class="x">nospam.invalid.</span>&#103;&#109;&#97;&#105;&#108;&#46;&#99;&#111;&#109;</span></p>
+</main>
+<script>
+// The address is kept out of this file's text, so that programs which collect addresses are less likely to
+// find it. Without this script it is still shown, but is not a link.
+(function () {
+  var place = document.getElementById("contact");
+  var address = place.getAttribute("data-c").split(" ").map(function (n) { return String.fromCharCode(n - 7); }).join("");
+  var link = document.createElement("a");
+  link.href = "mail" + "to:" + address;
+  link.textContent = address;
+  place.replaceWith(link);
+})();
+</script>
+</body>
+</html>
